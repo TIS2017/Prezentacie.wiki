@@ -15,6 +15,7 @@ agenda:
 
 priebeh stretnutia:
 
+
 1. dohodli sme sa na pravidelných stretnutiach v stredu o 13h, ohľadne budúceho týždňa ešte prebehne komunikácia mailom, kvôli projektovej schôdze, ktorej sa má cvičiaci v stredu poobede zúčastniť.
 členovia tímu sa dohodnú na svojich pravidelných tímových stretnutiach, na ktorých sa zúčastňujú všetci členovia. 
 
