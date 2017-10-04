@@ -1,8 +1,8 @@
 Zápisnica zo stretnutia tímu LOĎ... s cvičiacim
 
-dátum: 4.10.2017
+dátum: ''4.10.2017''
 
-prítomní: Dávid Fekiač, Miroslav Ferienčík, Mária Maďarová, Adam Vozár
+prítomní: ''Dávid Fekiač, Miroslav Ferienčík, Mária Maďarová, Adam Vozár''
 
 agenda:
 
