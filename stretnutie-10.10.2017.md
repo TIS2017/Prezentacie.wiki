@@ -29,4 +29,4 @@ Priebeh :
 
 5. Prešli sme si vybrané časti zdrojového kódu súčasnej verzie, ale ešte sme sa nerozhodli či ideme upravovať súčasný kód alebo implementovať všetko na novo.
 
-6. Cez aplikáciu "Messenger" sme si založili skupinovú konverzáciu s názvom "TEAM POVEDZ LOĎ". ![](https://www.shareicon.net/download/2016/07/10/119903_facebook-messenger_512x512.png)
+6. Cez aplikáciu "Messenger" sme si založili skupinovú konverzáciu s názvom "TEAM POVEDZ LOĎ".
