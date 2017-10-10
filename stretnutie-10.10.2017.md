@@ -11,7 +11,7 @@ agenda:
 * zdrojový kód súčasnej verzie systému
 * skupinový chat
 
-
+Priebeh : 
 
 1. Prešli sme si odpoveď zadávateľa na náš prvotný návrh požiadaviek. Poznámky a úpravy zadávateľa sme si poznačili a zhodnotili.
 
