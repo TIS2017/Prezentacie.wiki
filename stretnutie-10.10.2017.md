@@ -1,4 +1,5 @@
 dátum : _10.10.2017_
+
 prítomní: _Dávid Fekiač, Miroslav Ferienčík, Mária Maďarová, Adam Vozár_
 
 agenda:
