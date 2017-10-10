@@ -12,6 +12,7 @@ agenda:
 * skupinový chat
 
 
+
 1. Prešli sme si odpoveď zadávateľa na náš prvotný návrh požiadaviek. Poznámky a úpravy zadávateľa sme si poznačili a zhodnotili.
 
 2. Dohodli sme sa na spoločnom písaní finálneho dokumentu požiadaviek. Termín sme určili najbližší víkend (14-15 október), každý bude mať na starosti jednu kapitolu, pri písaní budeme neustále komunikovať cez skupinový hovor na skype.
