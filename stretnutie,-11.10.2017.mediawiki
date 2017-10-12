@@ -32,10 +32,7 @@ priebeh stretnutia:
 
 2. preštudovali sme si hrubý zoznam požiadaviek => tím získal spätnú väzbu o očakávanej podrobnosti a forme poŽiadaviek, je potrebné ich vylepšiť
 
-3. hľadá sa dokumentácia k predchádzajúcemu projetku => poslali sme mail Robertovi Stríbrnskému
-   robo.stribrnsky@gmail.com, odporúčam sa s vedúcim predch. skupiny R.S. stretnúť (medzitým bol kontakt
-   sprostredkovaný a R.S. je k dispozícii na stretnutie). výsledok: k aktuálnej verzii nie je dokumentácia,
-   lebo ju to nová verzia, ktorú celú prepísal R.S. mimo projektu TIS neskôr. 
+3. hľadá sa dokumentácia k predchádzajúcemu projetku => poslali sme mail Robertovi Stríbrnskému, robo.stribrnsky@gmail.com, odporúčam sa s vedúcim predch. skupiny R.S. stretnúť (medzitým bol kontakt sprostredkovaný a R.S. je k dispozícii na stretnutie). výsledok: k aktuálnej verzii nie je dokumentácia, lebo ju to nová verzia, ktorú celú prepísal R.S. mimo projektu TIS neskôr. 
 
 4. zvažuje sa, či pokračovať vo vývoji alebo navrhnúť celé znovu, možnosť posunutia termínov, ak to bude nevyhnutné. 
 A) celý systém vybudovať nanovo, B) rozšíriť existujúci systém. cvičiaci odporúča možnosť B, v prípade A) je potrebné vypracovať Katalóg požiadaviek na celý systém, v prípade B stačí uviesť požiadavky na zmeny, odporúčam preštudovať: http://dai.fmph.uniba.sk/courses/tvorbaIS/sl/RE_enhancement_and_replacement.png
