@@ -23,5 +23,5 @@ Miroslav - podieľal sa na zapísaní katalógu požiadaviek, písal zápisnicu 
 * niekto prejde podrobne tutorial Symfony a potom ostatným odprezentuje, čo zistil
 * stretnúť sa so Stríbrnským
 * dotiahnuť katalóg, poslať cvičiacemu ešte jednu krátku kontrolu a potom zadávateľovi
-* otvoriť úlohy (issues) z časti návrh a postupne ich začať riešiť, v časti D spraviť aspoň jeden activity diagram a podrobne rozpísať návrh nových častí, aby všetky požiadavky z katalógu požiadaviek boli v tomto návrhu zachytené a rozpísané ako sa naprogramujú
+* otvoriť úlohy (issues) z časti návrh a postupne ich začať riešiť, v časti D spraviť aspoň jeden activity diagram a podrobne rozpísať návrh nových častí, aby všetky požiadavky z katalógu požiadaviek boli v tomto návrhu zachytené a rozpísané ako sa naprogramujú, dávam do pozornosti aj nástroj designer v phpmyadmin.
 * stretnutie budúci týždeň len adhoc cez prestávku na konferencii a inak korešpodenčne
