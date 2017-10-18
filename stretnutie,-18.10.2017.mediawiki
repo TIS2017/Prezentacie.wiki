@@ -1,0 +1,27 @@
+Dátum: ''18.10.2017''
+
+Prítomní: ''Mária Maďarová, Miroslav Ferienčík, Dávid Fekiač, Adam Vozár, cvičiaci''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav tvorby špecifikácie
+# úlohy do ďalšieho stretnutia
+
+1. zhodnotenie práce od posledného stretnutia
+
+Miroslav - podieľal sa na zapísaní katalógu požiadaviek, písal zápisnicu zo stretnutia vývojárov, našiel tutorial k Symfony, Adam - komunikácia s cvičiacim, riešenie sfunkčenie admina v testovacom prostredí, Dávid - tvoril katalóg požiadaviek, študoval kód, vyhackoval admin prístup, Mária - vytvorila zdieľaný dokument, zapájala sa do tvorby katalógu, hackovala prístup.
+
+2. pozreli sme si aktuálny dokument špecifikácie požiadaviek:
+* funkcionalitu premiestniť zo soft. rozhraní do funkcionality a zlúčiť s tým, čo tam už je
+* stručne rozšíriť všetky popisy v 2. kapitole o cieľový stav aplikácie - aby bolo z popisu jasné, čo je v súčasnej verzii a čo nasleduje
+* rozšíriť podrobné požiadavky, aby boli jednoznačné, atomické a podrobné - majú obsahovať všetky potrebné informácie
+* 4 => 3.X volá sa Ostatné požiadavky, napr. a ide tam aj všetko z 3.1.1
+* prosím pridať reset hesla pre použíavateľov mailom
+
+3. úlohy
+* niekto prejde podrobne tutorial Symfony a potom ostatným odprezentuje, čo zistil
+* stretnúť sa so Stríbrnským
+* dotiahnuť katalóg, poslať cvičiacemu ešte jednu krátku kontrolu a potom zadávateľovi
+* otvoriť úlohy (issues) z časti návrh a postupne ich začať riešiť.
+* stretnutie budúci týždeň len adhoc cez prestávku na konferencii a inak korešpodenčne
