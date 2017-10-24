@@ -23,8 +23,8 @@ Priebeh :
 
 3. Všetci sa začíname učiť technológie, v ktorých budeme systém vyvíjať (php - symfony, bootstrap) a prechádzať si kód 
    hlbšie. Tutoriály, z ktorých sa budeme učiť:
-  * https://www.w3schools.com/bootstrap/default.asp
-  * https://www.w3schools.com/php/default.asp
-  * https://www.tutorialspoint.com/symfony/index.htm
+    * https://www.w3schools.com/bootstrap/default.asp
+    * https://www.w3schools.com/php/default.asp
+    * https://www.tutorialspoint.com/symfony/index.htm
 
 4. Stretnutie s autorom aktuálne verzie systému si dohodneme stretnutie po sviatkoch (vtedy by sme už mali mať ako taký prehlad v použitých technológiach a zdrojovom kóde.
