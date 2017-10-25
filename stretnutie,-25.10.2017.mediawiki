@@ -1,0 +1,19 @@
+Dátum: ''25.10.2017''
+
+Prítomní: ''Mária Maďarová, Miroslav Ferienčík, Dávid Fekiač, Adam Vozár, cvičiaci''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. zhodnotenie práce od posledného stretnutia
+
+David - upravy v Katalogu poziadaviek, Mária - zapracovanie úprav kat. pož., Adam - komunikoval so zad., cvic. povodnym koderom, rozbehal doma symfony framework, Miroslav - upravy v kat. poziadaviek, zapisnica zo strestnutia.
+
+2. katalog poziadaviek aj casti A, B, specifikacie zmergovat do master branch
+maximalna priorita: zoznamit sa s frameworkom a pripravit sa na stretnutie so zadavatelom
+druha priorita: pochopit model db, popisat si ho, a skonfrontovat vyslednu predstavu so autorom  predch. verzie, tretia" nakreslit GUI, stvrta priorita: cely dokument Navrh, podla ktoreho sa da naprograovat vsetky upravy v systeme = cize zoznam uprav - v ktorych triedach/suboroch ake funkcie pribudnuä
+
+3. zapisnice pisat priamo na stretnutiach, realizovat stretnutie s autorom predch. verzie
