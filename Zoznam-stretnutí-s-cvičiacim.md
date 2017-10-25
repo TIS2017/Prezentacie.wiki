@@ -3,3 +3,4 @@ Zápisnice zo stretnutí s cvičiacim:
 * [[zbieranie požiadaviek, 4.10.2017]] 
 * [[stretnutie, 11.10.2017]]
 * [[stretnutie, 18.10.2017]]
+* [[stretnutie, 25.10.2017]]
