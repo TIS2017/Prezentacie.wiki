@@ -27,4 +27,4 @@ Priebeh :
     * https://www.w3schools.com/php/default.asp
     * https://www.tutorialspoint.com/symfony/index.htm
 
-4. Stretnutie s autorom aktuálne verzie systému si dohodneme stretnutie po sviatkoch (vtedy by sme už mali mať ako taký prehlad v použitých technológiach a zdrojovom kóde.
+4. Stretnutie s autorom aktuálne verzie systému si dohodneme po sviatkoch (vtedy by sme už mali mať ako taký prehlad v použitých technológiach a zdrojovom kóde.
