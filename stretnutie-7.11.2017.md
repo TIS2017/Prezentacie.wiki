@@ -34,3 +34,5 @@ Priebeh :
     * do tabuľky _announcments_ pridávame riadok "video_URL"
     * do tabuľky _subjects_ pridávame "val_comment"
 
+3. Začali sme pracovať na výslednom dokumente návrhu.
+4. Prebrali sme umiestnenie a dizajn pridaných a upravených elementov.
