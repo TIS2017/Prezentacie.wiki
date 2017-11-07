@@ -24,12 +24,11 @@ Priebeh :
   * framework twig, symfony (odporúčania)
 
 2. Do dátového modelu pridávame 4 tabuľky a 2 upravujeme.
-Pridávame tabuľky : 
+   * Pridávame tabuľky : 
     * komenty k prezentáciám študentov
     * komenty k prezentáciám učiteľa
     * komenty k bonusovým úlohám
-  
-Upravujeme tabuľky : 
+   * Upravujeme tabuľky : 
     * do tabuľky _announcments_ pridávame riadok "video_URL"
     * do tabuľky _subjects_ pridávame "val_comment"
 
