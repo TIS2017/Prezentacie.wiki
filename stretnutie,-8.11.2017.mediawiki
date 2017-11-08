@@ -1,0 +1,17 @@
+Dátum: ''8.11.2017''
+
+Prítomní: ''Mária Maďarová, Miroslav Ferienčík, Dávid Fekiač, cvičiaci''
+
+Neprítomný, neospravedlnený: Adam Vozár
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. Miroslav - opakoval si php, podieľal sa na príprave dátového modelu a návrhu; Mária - pripravovala dátový model, Dávid - upravoval databázu, Adam - komunikoval.
+
+2. zvážiť naprogramovať odpovede na komentáre, aby bolo vidieť na ktorý komentár sa odpovedá a podľa toho sa odpovede zobrazili v danom poradí, optimalizovať model DB, pull request na merge do master branch hotovych dokumentov + pridat formalny suhlas zadavatela.
+
+3. rozdelit pracu na implementacii, zacat pripravovat testovacie scenare, uzavriet problematiku upgrade na php7, hlavne dotiahnut dokumnty navrhu
