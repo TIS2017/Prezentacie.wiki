@@ -1,0 +1,20 @@
+Dátum: ''8.11.2017''
+
+Prítomní: ''Mária Maďarová, Adam Vozár, Dávid Fekiač, cvičiaci''
+
+Neprítomný, ospravedlnený: Miroslav Ferienčík
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. Adam - spolupracoval na dokumentácii, prispieval aktualizovať datový model, komunikoval, 
+Mária - riešenie dátového modelu, konsolidácia dokumentu návrhu so špecifikáciou; Dávid - pripravuje návrh GUI, Miroslav - podieľal sa na GUI, aj db modeli, stmeloval tím
+
+2. diskutovali sme o datovom modeli - vo vzduchu visia dve alternativy: 1) namiesto tabulky teacher_presentation pouzivat presentation a ostatne tabulky, ktore su okolo vybudovane - vyhoda: mozno pouzit existujuci kod aj na veci tykajuce sa teacher presentacii, 2) pridat do tabulky teacher_presentation aj subject_id, lebo na toto prepojenie sa zda sa zabudlo,
+navrh pouzivatelskeho rozhrania - pekne, pripadne pridat viditelnost potvrdenia komentara len pre autora (studenta) komentara, do časti D pridať kapitolku, s očíslovaným zoznamom požiadaviek z KP, ku každej čo najstručnejšie ako je požiadavka realizovaná v návrhu: pridané pole v tabulke DB, pridaný formulár, zmenený kontroler, atd.
+V kode boli najdene duplicity, treba ich odstranit. Pridať diagram podľa rozhodnutia buď activity alebo sekvenčný.
+
+3. uzatvorit rozhodnutia datoveho modelu a doplnit to do dokumentacie. dokončiť celý dokument návrh, pripraviť postup implementácie a rozdeliť ju medzi členov tímu.
