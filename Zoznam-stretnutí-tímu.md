@@ -2,3 +2,4 @@
 * [[stretnutie 17.10.2017]]
 * [[stretnutie 24.10.2017]]
 * [[stretnutie 7.11.2017]]
+* [[stretnutie 21.11.2017]]
