@@ -1,0 +1,17 @@
+Dátum: ''8.11.2017''
+
+Prítomní: ''Mária Maďarová, Adam Vozár, Dávid Fekiač, Miroslav Ferienčík''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. Mária - okomentovanie návrhu GUI, založený dokument na testovacie scenáre, úprava dátového modelu podľa dohody minule, Adam - activity začal, komunikoval, neozýva sa pôvodný autor, Miroslav - vytvoril activity diagram, spolupracoval na popise návrhu GUI, Dávid - pridal do návrhu GUI a spolupracoval na návrhu GUI. snáď tento týždeň by mohol byť návrh odobrený.
+
+2. návrh tesne pred stavom hotový (dokatual. popis k dátovému modelu), v kazdom slusnom dokumente ma kazdy obrazok popisku vo formate Obr.X: vysvetlenie, drobny preklep v activity diagrame, najskor napisat coho sa activity diagram tyka
+doplnit do navrhu popis implementacie - do ktorych suborov ake funkcie sa idu pridat s kratkym vysvetlenim (ostatne - nemenene staci po skupinach vysvetlit, co robia). 
+
+3. odprezenovať návrh GUI zadávateľovi a prípadne zapracovať komentáre. dokončiť návrh. najvyšší čas začat s impelementáciou - to znamená najskôr rozdeliť na kúsky - po ktorých to budete pridávať a ktoré sa dobre rozdelia medzi vývojárov - to nemusí ísť do dokumentu návrh, ale pre vás - či už do zápisnice alebo do nejakého vášho pracovného dokumentu.
+
