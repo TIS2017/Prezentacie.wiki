@@ -1,0 +1,23 @@
+Dátum: ''30.11.2017''
+
+Prítomní: ''Mária Maďarová, Adam Vozár, Dávid Fekiač, Miroslav Ferienčík''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. všetci - prezentovali návrh GUI zadávateľovi - nová požiadavka na mailovací formulár, každý popísal časť zdrojového kódu, Miroslav, Dávid, Mária - plán ako modifikovať kód, Adam - spojazdnenie stránky lokálne
+
+2. návrh - až na pár drobností je pripravený, implementácie predbežne rozdelená na časti:
+
+1. veci týkajúce sa persistencie (Adam)
+2. resetovanie hesla, mailovanie (Mária)
+3. pridávanie komentárov (Dávid)
+4. nahrávanie prezentácií (Miroslav)
+5. úprava hodnotenia
+
+3. mergnúť do master branch aktualizovaný katalóg požiadaviek a dokončený návrh. dokončiť testovacie scenáre, stretnúť sa s vývojárom predch. verzie, vyrobiť 15+ issues, ktoré zodpovedajú čiastkovým implementačným úlohám.
+Zvážiť, či nevytvoriť hlavičky všetkých podstatných funkcií, ktoré idete naprogramovať s prázdnym telom, pripraviť
+zdrojáky do gitu tohto projektu, tak aby sa dali vybalit ako funkcna verzia na kempelene.
