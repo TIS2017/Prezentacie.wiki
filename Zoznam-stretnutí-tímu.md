@@ -4,3 +4,4 @@
 * [[stretnutie 7.11.2017]]
 * [[stretnutie 21.11.2017]]
 * [[stretnutie 28.11.2017]]
+* [[stretnutie 05.12.2017]]
