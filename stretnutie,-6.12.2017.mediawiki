@@ -1,0 +1,16 @@
+Dátum: ''6.12.2017''
+
+Prítomní: ''Mária Maďarová, Adam Vozár, Dávid Fekiač, Miroslav Ferienčík''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. Maria - vytvorila testovacie scenáre a pomáhala pri aktualizovaní dokumentov KP, navrh, Dávid -upravoval návrh, vytváranie issues, aktualizoval návrh GUI, Miroslav - organizoval, upravoval návrh, Adam - komunikoval, kód pôvodného systému do GITu.
+
+2. navrh je pripraveny, aj testovacie scenare, treba sa pustit do implementacie.
+
+3. zacne sa cim?  upratovanie vizualu, uprava viewov frontendu, potom stretnutie o db a o hodnoteni a o heslach a po stretnuti tieto veci tiez zacat riesit.
+ 
