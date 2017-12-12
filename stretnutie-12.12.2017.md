@@ -20,4 +20,4 @@ Priebeh :
 
 2. Dávid učil ostatných členov tímu ako používať git lebo nám to ešte akosi nešlo :)
 
-3.
+3. Adam začal pracovať na prvom issue, ktoré sa týka vytvorenie nových entít
