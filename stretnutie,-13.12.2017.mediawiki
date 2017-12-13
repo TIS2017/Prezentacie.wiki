@@ -1,0 +1,15 @@
+Dátum: ''13.12.2017''
+
+Prítomní: ''Mária Maďarová, Adam Vozár, Dávid Fekiač, Miroslav Ferienčík''
+
+Agenda:
+
+# zhodnotenie práce členov tímu od posledného stretnutia s cvičiacim
+# stav dokumentov navrhu
+# úlohy do ďalšieho stretnutia
+
+1. všetci - stretnutie s predchádzajúcim autorom a git, Adam - vytváranie entít.
+
+2. pracuje sa na implementácii, s predchádzajúcim autorom otvorilo možnosti a vyjasnilo otázky. 
+
+3. v stredu pred Vianocami sa môžem tešiť na prvé ukážky hotovej funkcionality. 
