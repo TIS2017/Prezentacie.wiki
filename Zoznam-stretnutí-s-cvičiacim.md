@@ -9,3 +9,4 @@ Zápisnice zo stretnutí s cvičiacim:
 * [[stretnutie, 22.11.2017]]
 * [[stretnutie, 30.11.2017]]
 * [[stretnutie, 6.12.2017]]
+* [[stretnutie, 13.12.2017]]
